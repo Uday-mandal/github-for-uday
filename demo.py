@@ -8,7 +8,5 @@ def my_function():
     my_function()
 
 
-new york
 
-    test()
-    
+    test() vuter raja dilo bor
